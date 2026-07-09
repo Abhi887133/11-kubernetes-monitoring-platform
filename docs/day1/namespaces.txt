@@ -1,0 +1,12 @@
+NAME                 STATUS   AGE
+argo-rollouts        Active   2d3h
+argocd               Active   2d7h
+default              Active   5d23h
+ingress-nginx        Active   2d
+kube-node-lease      Active   5d23h
+kube-public          Active   5d23h
+kube-system          Active   5d23h
+local-path-storage   Active   5d23h
+logging              Active   24h
+monitoring           Active   44m
+staging              Active   2d3h

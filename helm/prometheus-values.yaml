@@ -1,0 +1,16 @@
+grafana:
+  enabled: false
+initChownData:
+    enabled: false
+alertmanager:
+  enabled: true
+
+prometheus:
+  prometheusSpec:
+    retention: 7d
+
+nodeExporter:
+  enabled: true
+
+kubeStateMetrics:
+  enabled: true

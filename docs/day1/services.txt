@@ -1,0 +1,8 @@
+NAME                                      TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)                      AGE
+alertmanager-operated                     ClusterIP   None            <none>        9093/TCP,9094/TCP,9094/UDP   33m
+monitoring-kube-prometheus-alertmanager   ClusterIP   10.96.224.224   <none>        9093/TCP,8080/TCP            36m
+monitoring-kube-prometheus-operator       ClusterIP   10.96.30.210    <none>        443/TCP                      36m
+monitoring-kube-prometheus-prometheus     ClusterIP   10.96.78.232    <none>        9090/TCP,8080/TCP            36m
+monitoring-kube-state-metrics             ClusterIP   10.96.28.170    <none>        8080/TCP                     36m
+monitoring-prometheus-node-exporter       ClusterIP   10.96.144.227   <none>        9100/TCP                     36m
+prometheus-operated                       ClusterIP   None            <none>        9090/TCP                     33m
